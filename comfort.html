@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perspirex Comfort — Antitranspirante para Piel Sensible</title>
+  <meta name="description" content="Perspirex Comfort: antitranspirante clínico para piel sensible. Hasta 4 días de protección. Suave y eficaz desde la primera aplicación." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#0A1F44',paper:'#FAF8F4',mist:'#E8EEF7',accent:'#FF5A1F',success:'#1F7A4D',muted:'#5A6478'},fontFamily:{display:['Fraunces','Georgia','serif'],sans:['Inter','system-ui','sans-serif']}}}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{background-color:#FAF8F4;color:#0A1F44;padding-bottom:80px}
+    @media(min-width:768px){body{padding-bottom:0}}
+    .faq-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+    .faq-body.open{max-height:300px}
+    #site-header{transition:box-shadow .2s}
+    #site-header.scrolled{box-shadow:0 1px 18px rgba(10,31,68,.10)}
+    .thumb{border:2px solid transparent;transition:border-color .15s}
+    .thumb.active{border-color:#0A1F44}
+    .tab-btn{border-bottom:2px solid transparent;transition:border-color .15s,color .15s}
+    .tab-btn.active{border-bottom-color:#FF5A1F;color:#0A1F44;font-weight:600}
+    #sticky-cta{transform:translateY(100%);transition:transform .3s ease}
+    #sticky-cta.visible{transform:translateY(0)}
+  </style>
+</head>
+<body class="font-sans antialiased">
+
+<div class="bg-ink text-paper text-[11px] sm:text-xs font-medium py-2 text-center tracking-wide">
+  Envío gratis llevando 3 unidades &nbsp;·&nbsp; 3 cuotas sin interés &nbsp;·&nbsp;
+  <a href="farmacias.html" class="underline underline-offset-2 hover:text-mist transition-colors">También en farmacias ⚕️</a>
+</div>
+
+<header id="site-header" class="bg-paper sticky top-0 z-50 border-b border-mist">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="index.html"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/themes/common/logo-1448195337810373922-1777299829-7f6e3f40b9f81990eae633a9e34075bb1777299829.png" alt="Perspirex Argentina" class="h-10 w-auto object-contain"/></a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+      <a href="index.html#chooser" class="hover:text-accent transition-colors">Elegí tu producto</a>
+      <a href="index.html#como-funciona" class="hover:text-accent transition-colors">Cómo funciona</a>
+      <a href="index.html#resenas" class="hover:text-accent transition-colors">Reseñas</a>
+      <a href="farmacias.html" class="hover:text-accent transition-colors">Farmacias</a>
+      <a href="index.html#faq" class="hover:text-accent transition-colors">FAQ</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#" class="relative p-2 text-ink hover:text-accent transition-colors">
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+        <span class="absolute top-0.5 right-0.5 bg-accent text-white text-[9px] font-bold rounded-full w-4 h-4 flex items-center justify-center">0</span>
+      </a>
+      <button id="hamburger" class="md:hidden p-2 text-ink" aria-label="Menú">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="hidden md:hidden border-t border-mist bg-paper px-4 py-4 space-y-1 text-sm font-medium">
+    <a href="index.html#chooser" onclick="this.closest('nav').classList.add('hidden')" class="flex py-2.5 px-3 rounded-xl text-ink hover:bg-mist hover:text-accent transition-colors">Elegí tu producto</a>
+    <a href="index.html#como-funciona" onclick="this.closest('nav').classList.add('hidden')" class="flex py-2.5 px-3 rounded-xl text-ink hover:bg-mist hover:text-accent transition-colors">Cómo funciona</a>
+    <a href="farmacias.html" class="flex py-2.5 px-3 rounded-xl text-ink hover:bg-mist hover:text-accent transition-colors">Farmacias</a>
+    <a href="index.html#faq" onclick="this.closest('nav').classList.add('hidden')" class="flex py-2.5 px-3 rounded-xl text-ink hover:bg-mist hover:text-accent transition-colors">FAQ</a>
+  </nav>
+</header>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-2">
+  <nav class="text-xs text-muted flex items-center gap-1.5">
+    <a href="index.html" class="hover:text-accent transition-colors">Inicio</a><span>›</span>
+    <a href="index.html#productos" class="hover:text-accent transition-colors">Antitranspirantes</a><span>›</span>
+    <span class="text-ink font-semibold">Perspirex Comfort</span>
+  </nav>
+</div>
+
+<section class="py-8 px-4 sm:px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row gap-10 md:gap-14">
+
+      <!-- Gallery -->
+      <div class="flex-1 md:max-w-[480px]">
+        <div class="bg-mist/30 rounded-2xl p-6 md:p-10 flex items-center justify-center aspect-square mb-3">
+          <img id="main-img" src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/perspirex-comfort-recortado-0002614d34b3c60abf17773879550404-640-0.webp" alt="Perspirex Comfort" class="w-full h-full object-contain"/>
+        </div>
+        <div class="flex gap-2 overflow-x-auto pb-1">
+          <button class="thumb active rounded-xl w-[72px] h-[72px] flex-shrink-0 bg-mist/40 flex items-center justify-center p-1.5" data-src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/perspirex-comfort-recortado-0002614d34b3c60abf17773879550404-640-0.webp"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/perspirex-comfort-recortado-0002614d34b3c60abf17773879550404-640-0.webp" class="w-full h-full object-contain" alt=""/></button>
+          <button class="thumb rounded-xl w-[72px] h-[72px] flex-shrink-0 bg-mist/40 flex items-center justify-center p-1.5" data-src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/px%5Fcomfort%5F03-0a15c497ae59efac7817761851454058-1024-1024.webp"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/px%5Fcomfort%5F03-0a15c497ae59efac7817761851454058-1024-1024.webp" class="w-full h-full object-contain" alt=""/></button>
+          <button class="thumb rounded-xl w-[72px] h-[72px] flex-shrink-0 bg-mist/40 flex items-center justify-center p-1.5" data-src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/px%5Fcomfort%5F02-a3019747a83ddebed917761851453988-1024-1024.webp"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/px%5Fcomfort%5F02-a3019747a83ddebed917761851453988-1024-1024.webp" class="w-full h-full object-contain" alt=""/></button>
+          <button class="thumb rounded-xl w-[72px] h-[72px] flex-shrink-0 bg-mist/40 flex items-center justify-center p-1.5" data-src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/perspirex-comfort-1-7ef091f287f66d601517761851371984-1024-1024.webp"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/perspirex-comfort-1-7ef091f287f66d601517761851371984-1024-1024.webp" class="w-full h-full object-contain" alt=""/></button>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="flex-1">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="text-yellow-400 text-sm tracking-wide">★★★★★</span>
+          <span class="text-muted text-sm">5,0 &nbsp;·&nbsp; 2 reseñas</span>
+          <a href="#reviews" class="text-accent text-xs font-semibold hover:underline">Ver todas</a>
+        </div>
+        <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-blue-500 bg-blue-50 px-2.5 py-0.5 rounded-full mb-2">Para piel sensible · Sudoración leve</span>
+        <h1 class="font-display text-2xl sm:text-3xl font-bold text-ink mt-2 mb-1">Perspirex Comfort</h1>
+        <p class="text-muted text-sm leading-relaxed mb-5">El antitranspirante clínico más suave de la línea. Fórmula suave, eficacia probada. Ideal para piel sensible y primera vez.</p>
+        <div class="flex items-baseline gap-3 mb-1"><span class="text-3xl font-bold text-ink">$45.000</span></div>
+        <p class="text-muted text-sm mb-4">3 x $15.000 sin interés con todas las tarjetas</p>
+        <div class="bg-mist rounded-xl px-4 py-3 mb-6 text-sm">
+          <span class="font-semibold text-ink">¡Llevá más, pagá menos:</span><span class="text-muted ml-1">5% OFF comprando 2 · 10% OFF comprando 3</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <span class="text-sm font-medium text-ink">Cantidad</span>
+          <div class="flex items-center border border-mist rounded-xl overflow-hidden bg-white">
+            <button id="qty-minus" class="w-10 h-10 flex items-center justify-center text-ink hover:bg-mist transition-colors text-lg select-none">−</button>
+            <span id="qty-display" class="w-10 text-center text-sm font-semibold text-ink select-none">1</span>
+            <button id="qty-plus" class="w-10 h-10 flex items-center justify-center text-ink hover:bg-mist transition-colors text-lg select-none">+</button>
+          </div>
+        </div>
+        <div id="buy-box" class="flex flex-col gap-3">
+          <button class="w-full bg-accent hover:bg-orange-600 text-white font-bold py-4 rounded-2xl text-base transition-colors shadow-lg shadow-accent/20">Comprar ahora — $45.000</button>
+          <button class="w-full border-2 border-ink text-ink font-semibold py-3.5 rounded-2xl text-sm hover:bg-ink hover:text-paper transition-colors">Agregar al carrito</button>
+        </div>
+        <div class="grid grid-cols-3 gap-2 mt-6 pt-6 border-t border-mist text-center">
+          <div>
+            <svg class="w-5 h-5 text-success mx-auto mb-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+            <p class="text-[11px] text-muted">Envío a todo el país</p>
+          </div>
+          <div>
+            <svg class="w-5 h-5 text-success mx-auto mb-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            <p class="text-[11px] text-muted">Cambios y devoluciones</p>
+          </div>
+          <div>
+            <svg class="w-5 h-5 text-success mx-auto mb-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            <p class="text-[11px] text-muted">Pago seguro SSL</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-mist py-10 px-4 sm:px-6">
+  <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-5 text-center">
+    <div class="flex flex-col items-center gap-2.5"><div class="w-12 h-12 bg-ink rounded-full flex items-center justify-center"><svg class="w-5 h-5 text-paper" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div><div><div class="text-sm font-bold text-ink">3–4 días seco</div><div class="text-xs text-muted">Por aplicación</div></div></div>
+    <div class="flex flex-col items-center gap-2.5"><div class="w-12 h-12 bg-ink rounded-full flex items-center justify-center"><svg class="w-5 h-5 text-paper" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div><div><div class="text-sm font-bold text-ink">Roll-on 20 ml</div><div class="text-xs text-muted">Formato compacto</div></div></div>
+    <div class="flex flex-col items-center gap-2.5"><div class="w-12 h-12 bg-ink rounded-full flex items-center justify-center"><svg class="w-5 h-5 text-paper" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></div><div><div class="text-sm font-bold text-ink">Para axilas</div><div class="text-xs text-muted">Piel sensible</div></div></div>
+    <div class="flex flex-col items-center gap-2.5"><div class="w-12 h-12 bg-ink rounded-full flex items-center justify-center"><svg class="w-5 h-5 text-paper" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg></div><div><div class="text-sm font-bold text-ink">De noche</div><div class="text-xs text-muted">Sobre piel seca</div></div></div>
+  </div>
+</section>
+
+<section class="py-14 px-4 sm:px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="flex border-b border-mist mb-8 overflow-x-auto">
+      <button class="tab-btn active whitespace-nowrap text-sm py-3 px-5 text-ink" data-tab="desc">Descripción</button>
+      <button class="tab-btn whitespace-nowrap text-sm py-3 px-5 text-muted" data-tab="uso">Cómo usar</button>
+      <button class="tab-btn whitespace-nowrap text-sm py-3 px-5 text-muted" data-tab="ing">Ingredientes</button>
+      <button class="tab-btn whitespace-nowrap text-sm py-3 px-5 text-muted" data-tab="preguntas">Preguntas</button>
+    </div>
+
+    <div id="tab-desc" class="tab-content text-muted text-sm leading-relaxed space-y-4">
+      <p>Perspirex Comfort es el antitranspirante clínico con la fórmula más suave de la línea, diseñado especialmente para <strong class="text-ink">piel sensible</strong>. Proporciona control efectivo de la sudoración con excelente tolerancia, incluso en pieles propensas a la irritación.</p>
+      <p>Su fórmula de cloruro de aluminio de concentración moderada bloquea temporalmente los conductos sudoríparos, ofreciendo una protección de <strong class="text-ink">3 a 4 días</strong> por aplicación.</p>
+      <h3 class="text-ink font-semibold text-base mt-5 mb-2">Beneficios</h3>
+      <ul class="space-y-2">
+        <li class="flex items-start gap-2"><span class="text-success font-bold mt-0.5 flex-shrink-0">✓</span> Control del sudor por 3 a 4 días</li>
+        <li class="flex items-start gap-2"><span class="text-success font-bold mt-0.5 flex-shrink-0">✓</span> Alta tolerancia en piel sensible</li>
+        <li class="flex items-start gap-2"><span class="text-success font-bold mt-0.5 flex-shrink-0">✓</span> Reduce humedad y olor</li>
+        <li class="flex items-start gap-2"><span class="text-success font-bold mt-0.5 flex-shrink-0">✓</span> No requiere uso diario</li>
+        <li class="flex items-start gap-2"><span class="text-success font-bold mt-0.5 flex-shrink-0">✓</span> Ideal para comenzar con antitranspirantes clínicos</li>
+      </ul>
+      <div class="bg-mist rounded-xl p-4 mt-5"><p class="text-xs"><strong class="text-ink">Consejo:</strong> Si después de usar Comfort querés más eficacia, podés probar Original o Strong. Muchos usuarios empiezan con Comfort para adaptar la piel.</p></div>
+    </div>
+
+    <div id="tab-uso" class="tab-content hidden">
+      <ol class="space-y-6 text-sm">
+        <li class="flex gap-4 items-start"><div class="w-9 h-9 bg-accent rounded-full text-white font-bold flex items-center justify-center flex-shrink-0 text-sm shadow-md shadow-accent/25">1</div><div><strong class="text-ink block mb-1">Asegurate de que la zona esté completamente seca</strong><p class="text-muted leading-relaxed">Duchate y secate bien. Esperá unos minutos antes de aplicar.</p></div></li>
+        <li class="flex gap-4 items-start"><div class="w-9 h-9 bg-accent rounded-full text-white font-bold flex items-center justify-center flex-shrink-0 text-sm shadow-md shadow-accent/25">2</div><div><strong class="text-ink block mb-1">Aplicá de noche con una pasada suave</strong><p class="text-muted leading-relaxed">Una pasada leve es suficiente. La fórmula es concentrada.</p></div></li>
+        <li class="flex gap-4 items-start"><div class="w-9 h-9 bg-accent rounded-full text-white font-bold flex items-center justify-center flex-shrink-0 text-sm shadow-md shadow-accent/25">3</div><div><strong class="text-ink block mb-1">Dejalo actuar toda la noche</strong><p class="text-muted leading-relaxed">Dormí normalmente. No cubras con ropa ajustada la primera hora.</p></div></li>
+        <li class="flex gap-4 items-start"><div class="w-9 h-9 bg-accent rounded-full text-white font-bold flex items-center justify-center flex-shrink-0 text-sm shadow-md shadow-accent/25">4</div><div><strong class="text-ink block mb-1">Lavate a la mañana siguiente</strong><p class="text-muted leading-relaxed">El efecto antitranspirante permanece después de la ducha.</p></div></li>
+      </ol>
+      <div class="mt-8 bg-mist rounded-xl p-4 text-sm space-y-1">
+        <p><strong class="text-ink">Inicio:</strong> <span class="text-muted">2–3 noches consecutivas.</span></p>
+        <p><strong class="text-ink">Mantenimiento:</strong> <span class="text-muted">Cada 2 a 4 días según necesidad.</span></p>
+      </div>
+    </div>
+
+    <div id="tab-ing" class="tab-content hidden text-sm text-muted space-y-4">
+      <div><h3 class="text-ink font-semibold mb-2">Ingrediente activo</h3><p>Cloruro de Aluminio Hexahidratado (concentración moderada — formulado para piel sensible)</p></div>
+      <div class="bg-mist rounded-xl p-4 font-mono text-xs leading-relaxed">Aluminium Chlorohydrate, Aqua, Propylene Glycol, Hydroxyethylcellulose, Citric Acid.</div>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <span class="text-xs bg-success/10 text-success px-3 py-1.5 rounded-full font-semibold">Sin parabenos</span>
+        <span class="text-xs bg-success/10 text-success px-3 py-1.5 rounded-full font-semibold">Sin alcohol</span>
+        <span class="text-xs bg-success/10 text-success px-3 py-1.5 rounded-full font-semibold">Sin fragancia</span>
+        <span class="text-xs bg-success/10 text-success px-3 py-1.5 rounded-full font-semibold">Testado en piel sensible</span>
+      </div>
+    </div>
+
+    <div id="tab-preguntas" class="tab-content hidden space-y-3">
+      <div class="border border-mist rounded-2xl overflow-hidden">
+        <button class="faq-btn w-full text-left flex items-center justify-between px-5 py-4 font-semibold text-sm text-ink hover:text-accent transition-colors"><span class="pr-3">¿Es seguro para piel sensible o con eccema?</span><span class="faq-icon text-xl font-light flex-shrink-0 leading-none">+</span></button>
+        <div class="faq-body"><p class="px-5 pb-4 text-sm text-muted leading-relaxed">Comfort es la variante con mejor perfil de tolerancia de la línea. Si tu piel reacciona a otros antitranspirantes, Comfort está formulado especialmente para minimizar la irritación. Si tenés eccema activo o piel muy comprometida, consultá con tu dermatólogo antes de usar.</p></div>
+      </div>
+      <div class="border border-mist rounded-2xl overflow-hidden">
+        <button class="faq-btn w-full text-left flex items-center justify-between px-5 py-4 font-semibold text-sm text-ink hover:text-accent transition-colors"><span class="pr-3">¿Puedo pasar a Original o Strong después?</span><span class="faq-icon text-xl font-light flex-shrink-0 leading-none">+</span></button>
+        <div class="faq-body"><p class="px-5 pb-4 text-sm text-muted leading-relaxed">Sí. Muchos usuarios empiezan con Comfort para que la piel se adapte al cloruro de aluminio, y después migran a Original o Strong si quieren más días de protección o tienen sudoración más intensa. No hay ningún problema en cambiar de variante.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="bg-mist py-14 px-4 sm:px-6">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="font-display text-2xl font-bold text-ink mb-8">Reseñas — Perspirex Comfort</h2>
+    <div class="bg-white rounded-2xl p-6 flex items-center gap-8 mb-6">
+      <div class="text-center flex-shrink-0"><div class="font-display text-5xl font-bold text-ink leading-none">5,0</div><div class="text-yellow-400 text-lg mt-1.5 tracking-wide">★★★★★</div><div class="text-xs text-muted mt-1.5">2 reseñas</div></div>
+      <div class="flex-1 space-y-2">
+        <div class="flex items-center gap-3 text-xs"><span class="text-muted w-3 text-right">5</span><div class="flex-1 bg-mist rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full w-full"></div></div><span class="text-muted w-3">2</span></div>
+        <div class="flex items-center gap-3 text-xs"><span class="text-muted w-3 text-right">4</span><div class="flex-1 bg-mist rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width:0"></div></div><span class="text-muted w-3">0</span></div>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <div class="bg-white rounded-2xl p-6"><div class="text-yellow-400 text-sm tracking-wide mb-2">★★★★★</div><p class="text-ink text-sm leading-relaxed mb-4 italic">"Tengo piel muy sensible y siempre tuve miedo de los antitranspirantes. Comfort no irrita nada y dura hasta 4 días. Increíble."</p><div class="flex items-center gap-3"><div class="w-8 h-8 bg-ink rounded-full flex items-center justify-center text-paper text-xs font-bold flex-shrink-0">V</div><div><div class="text-sm font-semibold text-ink">Valentina S.</div><div class="text-xs text-muted">Buenos Aires · Compra verificada</div></div></div></div>
+      <div class="bg-white rounded-2xl p-6"><div class="text-yellow-400 text-sm tracking-wide mb-2">★★★★★</div><p class="text-ink text-sm leading-relaxed mb-4 italic">"Lo empecé a usar por recomendación de mi dermatóloga. Funciona muy bien y mi piel lo tolera perfecto. Lo sigo comprando."</p><div class="flex items-center gap-3"><div class="w-8 h-8 bg-ink rounded-full flex items-center justify-center text-paper text-xs font-bold flex-shrink-0">L</div><div><div class="text-sm font-semibold text-ink">Luciana P.</div><div class="text-xs text-muted">Córdoba · Compra verificada</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-14 px-4 sm:px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="font-display text-2xl font-bold text-ink mb-7">También te puede interesar</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div class="bg-white rounded-2xl border border-mist p-5 flex gap-4 items-center hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/perspirex-original-recortado-6d7010260fdd02095417773879673869-640-0.webp" class="w-20 h-20 object-contain flex-shrink-0" alt="Original"/><div><div class="text-[11px] font-bold text-indigo-500 uppercase tracking-wide mb-1">Original</div><div class="text-sm font-bold text-ink mb-0.5">Roll-On Moderada</div><div class="text-sm font-bold text-ink">$45.000</div><a href="original.html" class="text-xs text-accent font-bold mt-2 inline-block hover:underline">Ver →</a></div></div>
+      <div class="bg-ink rounded-2xl p-5 flex gap-4 items-center hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/perspirex-strong-recortado-411c87875afac2af7a17773880400081-640-0.webp" class="w-20 h-20 object-contain flex-shrink-0" alt="Strong"/><div><div class="text-[11px] font-bold text-accent uppercase tracking-wide mb-1">Strong</div><div class="text-sm font-bold text-paper mb-0.5">Roll-On Intensa</div><div class="text-sm font-bold text-paper">$45.000</div><a href="producto.html" class="text-xs text-accent font-bold mt-2 inline-block hover:underline">Ver →</a></div></div>
+      <div class="bg-white rounded-2xl border border-mist p-5 flex gap-4 items-center hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"><img src="https://dcdn-us.mitiendanube.com/stores/007/564/869/products/hand-lotion-recortado-080006557d4bf6f7af17773881090019-480-0.webp" class="w-20 h-20 object-contain flex-shrink-0" alt="Loción Manos"/><div><div class="text-[11px] font-bold text-teal-600 uppercase tracking-wide mb-1">Loción</div><div class="text-sm font-bold text-ink mb-0.5">Antitranspirante Manos</div><div class="text-sm font-bold text-ink">$60.000</div><a href="manos.html" class="text-xs text-accent font-bold mt-2 inline-block hover:underline">Ver →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-ink text-paper pt-12 pb-10 px-4 sm:px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 border-b border-paper/10 pb-10 mb-8">
+      <div><h4 class="text-[11px] font-bold uppercase tracking-[0.18em] text-paper/35 mb-4">Productos</h4><ul class="space-y-2 text-sm"><li><a href="comfort.html" class="text-accent font-semibold">Comfort Roll-On</a></li><li><a href="original.html" class="text-paper/60 hover:text-paper transition-colors">Original Roll-On</a></li><li><a href="producto.html" class="text-paper/60 hover:text-paper transition-colors">Strong Roll-On</a></li><li><a href="manos.html" class="text-paper/60 hover:text-paper transition-colors">Loción Manos</a></li><li><a href="pies.html" class="text-paper/60 hover:text-paper transition-colors">Loción Pies</a></li></ul></div>
+      <div><h4 class="text-[11px] font-bold uppercase tracking-[0.18em] text-paper/35 mb-4">Información</h4><ul class="space-y-2 text-sm"><li><a href="farmacias.html" class="text-paper/60 hover:text-paper transition-colors">Farmacias</a></li><li><a href="index.html#como-funciona" class="text-paper/60 hover:text-paper transition-colors">Cómo funciona</a></li><li><a href="nosotros.html" class="text-paper/60 hover:text-paper transition-colors">Sobre nosotros</a></li><li><a href="contacto.html" class="text-paper/60 hover:text-paper transition-colors">Contacto</a></li></ul></div>
+      <div><h4 class="text-[11px] font-bold uppercase tracking-[0.18em] text-paper/35 mb-4">Legal</h4><ul class="space-y-2 text-sm"><li><a href="#" class="text-paper/60 hover:text-paper transition-colors">Política de envíos</a></li><li><a href="#" class="text-paper/60 hover:text-paper transition-colors">Cambios y devoluciones</a></li><li><a href="#" class="text-paper/60 hover:text-paper transition-colors">Privacidad</a></li></ul></div>
+      <div><h4 class="text-[11px] font-bold uppercase tracking-[0.18em] text-paper/35 mb-4">Contacto</h4><ul class="space-y-2 text-sm"><li><a href="mailto:ventas@perspirex.ar" class="text-paper/60 hover:text-paper transition-colors">ventas@perspirex.ar</a></li><li><a href="contacto.html" class="text-paper/60 hover:text-paper transition-colors">Formulario de contacto</a></li></ul></div>
+    </div>
+    <div class="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-paper/35">
+      <span>© 2026 Perspirex Argentina · CUIT 30-71858572-0</span>
+      <a href="index.html" class="hover:text-paper/70 transition-colors">← Volver a la tienda</a>
+    </div>
+  </div>
+</footer>
+
+<div id="sticky-cta" class="fixed bottom-0 left-0 right-0 z-50 bg-paper/95 backdrop-blur-sm border-t border-mist px-4 py-3 md:hidden">
+  <button class="w-full bg-accent hover:bg-orange-600 text-white font-bold py-4 rounded-2xl text-base transition-colors">Comprar ahora — $45.000</button>
+</div>
+
+<script>
+  document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobile-menu').classList.toggle('hidden'));
+  window.addEventListener('scroll',()=>document.getElementById('site-header').classList.toggle('scrolled',window.scrollY>8),{passive:true});
+  document.querySelectorAll('.thumb').forEach(t=>t.addEventListener('click',()=>{document.getElementById('main-img').src=t.dataset.src;document.querySelectorAll('.thumb').forEach(x=>x.classList.remove('active'));t.classList.add('active')}));
+  let qty=1;
+  document.getElementById('qty-plus').addEventListener('click',()=>{qty=Math.min(qty+1,99);document.getElementById('qty-display').textContent=qty});
+  document.getElementById('qty-minus').addEventListener('click',()=>{qty=Math.max(qty-1,1);document.getElementById('qty-display').textContent=qty});
+  document.querySelectorAll('.tab-btn').forEach(btn=>btn.addEventListener('click',()=>{const tab=btn.dataset.tab;document.querySelectorAll('.tab-btn').forEach(b=>{b.classList.remove('active','text-ink');b.classList.add('text-muted')});document.querySelectorAll('.tab-content').forEach(c=>c.classList.add('hidden'));btn.classList.add('active','text-ink');btn.classList.remove('text-muted');document.getElementById('tab-'+tab).classList.remove('hidden')}));
+  document.querySelectorAll('.faq-btn').forEach(btn=>btn.addEventListener('click',()=>{const body=btn.nextElementSibling;const icon=btn.querySelector('.faq-icon');const isOpen=body.classList.contains('open');document.querySelectorAll('.faq-body').forEach(b=>b.classList.remove('open'));document.querySelectorAll('.faq-icon').forEach(i=>i.textContent='+');if(!isOpen){body.classList.add('open');icon.textContent='−'}}));
+  const stickyCta=document.getElementById('sticky-cta');const buyBox=document.getElementById('buy-box');
+  if(buyBox&&stickyCta){new IntersectionObserver(entries=>stickyCta.classList.toggle('visible',!entries[0].isIntersecting),{threshold:.1}).observe(buyBox)}
+</script>
+</body>
+</html>
